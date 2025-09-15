@@ -1,0 +1,5 @@
+{
+  "name": "Flash Study",
+  "description": "Una aplicación web impulsada por IA para ayudarte a estudiar de manera más efectiva generando automáticamente tarjetas de memoria, resúmenes y exámenes de práctica a partir de tus materiales de estudio.",
+  "requestFramePermissions": []
+}
